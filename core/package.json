@@ -24,7 +24,7 @@
   "types": "index.d.ts",
   "dependencies": {
     "flexsearch": "^0.7.21",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "prettier": "^2.7.1"
   },
   "devDependencies": {
